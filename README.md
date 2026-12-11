@@ -2,8 +2,8 @@
 
 ## Student Information
 
-- Name: Nandana Shaji
-- Register Number: 26PMC139
+- Name: Rahul Rajeev
+- Register Number: 26PMC143
 - Programme: MCA
 - Academic Year: 2026-2027
 
